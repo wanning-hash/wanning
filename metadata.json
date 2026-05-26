@@ -1,0 +1,6 @@
+{
+  "name": "kwateraOS",
+  "description": "Das Betriebssystem für Monteurzimmer-Anbieter - Automatisieren Sie Buchungen, Kommunikation, Rechnungen und Belegungen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
